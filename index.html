@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b3b8c">
+  <title>متجر Rov للكمبيوتر</title>
+  <meta name="description" content="لابتوبات وكمبيوترات وإكسسوارات. اختار المنتج واطلب على واتساب.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b3b8c'/%3E%3Crect x='7' y='9' width='18' height='12' rx='2' fill='none' stroke='white' stroke-width='2'/%3E%3Cpath d='M5 24h22' stroke='white' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="./">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+            <path d="M2 20h20"></path>
+          </svg>
+        </span>
+        <span id="brandName">متجر Rov للكمبيوتر</span>
+      </a>
+
+      <div class="search">
+        <label class="sr-only" for="search">ابحث عن منتج</label>
+        <input id="search" type="search" placeholder="دوّر على منتج…" autocomplete="off">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.2-3.2"></path>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div class="hero__panel">
+        <svg class="hero__art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=".55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="13" rx="2"></rect>
+          <path d="M1 21h22"></path>
+          <path d="M8 17v4M16 17v4"></path>
+        </svg>
+        <h1 id="storeName">متجر Rov للكمبيوتر</h1>
+        <p id="tagline">لابتوبات وكمبيوترات وإكسسوارات — اختار واطلب على واتساب في ثانية.</p>
+        <ul class="hero__points">
+          <li>أسعار بالجنيه المصري</li>
+          <li>الطلب على واتساب</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="container toolbar">
+      <div class="chips" id="chips" role="group" aria-label="تصفية حسب النوع"></div>
+      <p class="count" id="count" aria-live="polite"></p>
+    </section>
+
+    <div class="container">
+      <p class="notice" id="notice" hidden>
+        <strong>تنبيه:</strong> المنتجات اللي تحت أمثلة للتجربة. استبدلها بمنتجاتك من ملف
+        <code>products.json</code> — والتنبيه ده بيختفي لوحده أول ما تشيل الأمثلة.
+      </p>
+    </div>
+
+    <section class="container" aria-live="polite">
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" hidden>مفيش منتج بالاسم ده. جرّب كلمة تانية أو اختار "الكل".</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p id="footerText">للدعم والاستفسار: على واتساب.</p>
+      <p class="footer__small">© <span id="year">2026</span> — كل الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
