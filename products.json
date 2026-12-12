@@ -60,6 +60,14 @@
       "category": "تخزين",
       "image": "",
       "example": true
+    },
+    {
+      "id": "hot-chocolate",
+      "name": "هوتشوكليت",
+      "description": "مشروب دافي بطعم الشوكولاتة.",
+      "price": 150,
+      "category": "مشروبات",
+      "image": "assets/products/hot-chocolate.jpg"
     }
   ]
 }
